@@ -3,7 +3,7 @@
   <p><b>3D-питомец на рабочий стол Windows на Rust и Direct3D 11</b></p>
   <p>Бегает за курсором, реагирует на клики, колёсико мыши, громкость и системные события</p>
   <br>
-  <img src="demo.gif" alt="NekoCursor Preview" width="750">
+  <img src="Анимация.gif" alt="NekoCursor Preview" width="750">
 </div>
 
 ---
