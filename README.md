@@ -4,6 +4,13 @@
   <p>Бегает за курсором, реагирует на клики, колёсико мыши, громкость и системные события</p>
   <br>
   <img src="Анимация.gif" alt="NekoCursor Preview" width="750">
+  <br><br>
+  <table>
+    <tr>
+      <td align="center"><img src="image.jpg" width="360"><br><b>Тёмная тема / Dark Theme</b></td>
+      <td align="center"><img src="image (1).jpg" width="360"><br><b>Светлая тема / Light Theme</b></td>
+    </tr>
+  </table>
 </div>
 
 ---
